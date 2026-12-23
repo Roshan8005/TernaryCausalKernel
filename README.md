@@ -1,3 +1,5 @@
+> **Archived & Merged:** This repository has been merged into [SPECIAL-SENSE-AI](https://github.com/Roshan8005/SPECIAL-SENSE-AI) (`backend/causal_kernel/`). Please follow active development there.
+
 # Ternary Causal Kernel
 
 Standalone Python reference implementation of **Multi-Valued Paraconsistent Epistemic Logic** integrating **Kleene's Strong Three-Valued Logic ($K_3$)** and **Judea Pearl's do-calculus** to flag unidentifiable causal queries instead of hallucinating.
